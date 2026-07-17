@@ -1,0 +1,338 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.section_body{
+    display: flex;
+}
+.first{
+    width:35%;
+    height:100vh;
+    background-image:url("Images/bg-main-desktop.png");
+    background-size:cover;
+    background-repeat:no-repeat;
+
+background-position:center;
+    position:relative; /* Parent for the cards */
+}
+
+.front-card{
+    position:absolute;
+    top:120px;
+    left:180px;   /* Pushes it to the right */
+    width:350px;
+}
+
+.back-card{
+    position:absolute;
+    top:340px;
+    left:250px;   /* Pushes it even farther out */
+    width:350px;
+}
+.logo{
+    position:absolute;
+    top:150px;
+    left:200px;
+}
+.first h3{
+    position: absolute;
+    top: 230px;
+    left: 200px;
+    color: white;
+    font-weight: normal;
+}
+.card_text {
+    position: absolute;
+    top: 280px;
+    left: 200px;
+    display: flex;
+    gap: 70px;
+    color: white;
+    font-weight: normal;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.text{
+    position: absolute;
+    top: 280px;
+    left: 200px;
+}
+
+.second form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 50px;
+  margin-left: 200px;
+  margin-top: 80px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.second label {
+  display: block;
+  font-size: 0.9rem;
+  color: hsl(278, 68%, 11%);
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.second input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid hsl(270, 3%, 87%);
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.second input::placeholder {
+  color: hsl(279, 6%, 55%);
+}
+.form-group{
+    display: flex;
+    gap: 30px;
+}
+
+.exp-date {
+  display: flex;
+  gap: 10px;
+}
+
+.exp-date input {
+  flex: 1;
+}
+
+
+span {
+  font-size: 12.8px;
+  color: red;
+  margin-top: -8px;
+  display: block;
+}
+
+
+#submit_btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: hsl(278, 68%, 11%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#submit_btn:hover {
+  background: hsl(278, 94%, 30%);
+}
+#success_state {
+  margin-top: 100px;
+  font-family: 'Segoe UI', sans-serif;
+  margin-left: 200px;
+}
+
+#success_state h2 {
+  color: hsl(278, 68%, 11%);
+  margin: 20px 0 10px;
+}
+
+#success_state p {
+  color: hsl(279, 6%, 55%);
+  margin-bottom: 20px;
+}
+
+#continue_btn {
+  width: 100%;
+  padding: 12px;
+  background: hsl(278, 68%, 11%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#continue_btn:hover {
+  background: hsl(278, 94%, 30%);
+}
+
+
+
+/* =========================
+   MEDIA QUERIES
+   ========================= */
+
+/* Small phones (up to 480px) */
+@media (max-width: 480px) {
+  .section_body {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .first {
+    width: 100%;
+    height: auto;
+    background-image: url("Images/bg-main-mobile.png"); /* optional mobile bg */
+    background-size: cover;
+    background-position: center;
+    padding: 20px 0;
+  }
+
+  .front-card, .back-card {
+    position: static;
+    width: 90%;
+    margin: 10px auto;
+    display: block;
+  }
+
+  .logo, .first h3, .card_text {
+    position: static;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .second form, #success_state {
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+  }
+
+  .form-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* Tablets (481px–768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .section_body {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .first {
+    width: 100%;
+    height: auto;
+    background-size: cover;
+    padding: 30px 0;
+  }
+
+  .front-card, .back-card {
+    position: static;
+    width: 70%;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .logo, .first h3, .card_text {
+    position: static;
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  .second form, #success_state {
+    margin: 30px auto;
+    padding: 30px;
+    width: 80%;
+  }
+
+  .form-group {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
+
+/* Laptops (769px–1200px) */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .section_body {
+    flex-direction: row;
+  }
+
+  .first {
+    width: 40%;
+    height: 100vh;
+    background-size: cover;
+  }
+
+  .front-card {
+    top: 100px;
+    left: 100px;
+    width: 300px;
+  }
+
+  .back-card {
+    top: 300px;
+    left: 150px;
+    width: 300px;
+  }
+
+  .logo {
+    top: 120px;
+    left: 120px;
+  }
+
+  .first h3 {
+    top: 200px;
+    left: 120px;
+  }
+
+  .card_text {
+    top: 250px;
+    left: 120px;
+    gap: 40px;
+  }
+
+  .second form, #success_state {
+    margin-left: 100px;
+    margin-top: 60px;
+    padding: 40px;
+    max-width: 350px;
+  }
+}
+
+/* Large screens (1201px and above) */
+@media (min-width: 1201px) {
+  .section_body {
+    flex-direction: row;
+  }
+
+  .first {
+    width: 35%;
+    height: 100vh;
+  }
+
+  .front-card {
+    top: 120px;
+    left: 180px;
+    width: 350px;
+  }
+
+  .back-card {
+    top: 340px;
+    left: 250px;
+    width: 350px;
+  }
+
+  .logo {
+    top: 150px;
+    left: 200px;
+  }
+
+  .first h3 {
+    top: 230px;
+    left: 200px;
+  }
+
+  .card_text {
+    top: 280px;
+    left: 200px;
+    gap: 70px;
+  }
+
+  .second form, #success_state {
+    margin-left: 200px;
+    margin-top: 80px;
+    padding: 50px;
+    max-width: 400px;
+  }
+}

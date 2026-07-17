@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interacive card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="section_body">
+    <div class="first">
+        <img class="front-card" src="Images/bg-card-front.png" alt="front">
+        <img class="logo" src="Images/card-logo.svg" alt="logo">
+        <h3>0000 0000 0000 0000</h3>
+        <div class="card_text">
+            <h4>JANE APPLESEED</h4>
+            <p>00/00</p>
+        </div>
+        <!-- <div class="text">
+            <p>000</p>
+        </div> -->
+        <img class="back-card" src="Images/bg-card-back (1).png" alt="back">
+    </div>
+
+    <div class="second">
+  
+  <form id="card_form">
+    <div>
+      <label for="holder_name_input">CARDHOLDER NAME</label>
+      <input type="text" id="holder_name_input" placeholder="eg. Jane Appleseed"/>
+      <span id="hname_error"></span>
+    </div>
+    <div>
+      <label for="number_input">CARD NUMBER</label>
+<input type="text" id="number_input" placeholder="eg. 1234 5678 9123 0000"/>
+<span id="number_error"></span>
+
+    </div>
+    <div class="form-group">
+      <div>
+        <label for="exp-month">EXP. DATE (MM/YY)</label>
+        <div class="exp-date">
+          <input type="text" id="exp-month" placeholder="MM" maxlength="2">
+          <input type="text" id="exp-year" placeholder="YY" maxlength="2">
+        </div>
+        <span id="exp_error"></span>
+      </div>
+      <div>
+        <label for="cvc_input">CVC</label>
+        <input type="number" id="cvc_input" placeholder="eg. 123"/>
+        <span id="CVCnumber_error"></span>
+      </div>
+    </div>
+    <button type="button" id="submit_btn">Confirm</button>
+  </form>
+
+ 
+  <div id="success_state" style="display:none; text-align:center;">
+    <img src="Images/icon-complete.svg" alt="Success Tick" width="80">
+    <h2>THANK YOU!</h2>
+    <p>We’ve added your card details</p>
+    <button type="button" id="continue_btn">Continue</button>
+  </div>
+</div>
+
+</section>
+</body>
+<script src="./script.js"></script>
+
+</html>
